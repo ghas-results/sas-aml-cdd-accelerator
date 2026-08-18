@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-18T19:30:00Z",
+  "_captured_run_id": "r_fca92e18b9354b78a1721136c26797ca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table work.alert_network_exp created.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "1001        1002",
+    "1002        1003",
+    "2001        2001"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

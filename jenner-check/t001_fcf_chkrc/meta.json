@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fcf_chkrc",
+  "source_file": "macros/fcf_chkrc.sas",
+  "source_blob_sha": "5c2e5c4bf0f44af368f9ebea6b76cb858058733c",
+  "source_commit": "89b52be9d6090f3114b0b0f6db731a1ae54708e0",
+  "notes": "fcf_chkrc is the batch framework's return-code sentinel, checked after every PROC SQL step. Caller drives it through a clean PROC SQL step (bat_abort=N) and a PROC SQL step against a missing table (bat_abort=Y), unmodified macro copied below the caller."
+}

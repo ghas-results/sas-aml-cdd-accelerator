@@ -1,0 +1,14 @@
+                                   Expanded alert network (fdx_expand_alert_network)
+
+l_alert_id  r_alert_id
+      1001        1001
+      1001        1002
+      1001        1003
+      1002        1001
+      1002        1002
+      1002        1003
+      1003        1001
+      1003        1002
+      1003        1003
+      2001        2001
+

@@ -1,0 +1,44 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.hist_case_data
+
+
+NOTE: Wrote work.hist_case_data (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.hist_case_data
+
+NOTE: PROC CONTENTS: OUT=work.hist_case_datamd2 created with 5 variables
+NOTE: PROC CONTENTS: data=work.hist_case_data obs=1 vars=5 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable COLUMNS = alert_count case_id disposition investigator risk_score
+NOTE: PROC SQL statement used.
+NOTE:columns is alert_count case_id disposition investigator risk_score
+NOTE: PROC TRANSPOSE data=work.hist_case_data
+
+NOTE: Created 5 rows.
+NOTE: Output written to /tmp/work/r_ec3a7d111a39411b9383360ec6bff660/work/5e85bf16-0b0e-4375-bd97-544ebb1d98cf/hist_case_datatrn.avro.
+NOTE: DATA _null_
+
+_NAME_=alert_count COL1=3 _ERROR_=0 _N_=1
+_NAME_=case_id COL1=CASE-00042 _ERROR_=0 _N_=2
+_NAME_=disposition COL1=ESCALATED _ERROR_=0 _N_=3
+_NAME_=investigator COL1=J. Rivera _ERROR_=0 _N_=4
+_NAME_=risk_score COL1=742 _ERROR_=0 _N_=5
+
+NOTE: Read 5 rows from work.hist_case_datatrn.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.case_comment
+
+
+NOTE: Read 5 rows from work.hist_case_datatrn.
+NOTE: Wrote work.case_comment (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.case_comment
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables

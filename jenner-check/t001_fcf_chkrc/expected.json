@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T19:30:00Z",
+  "_captured_run_id": "r_b525ef1cd4ac4b6fb58e4dd1f2998417",
+  "status": "error",
+  "exit_code": 2,
+  "log_contains": [
+    "NOTE: {START: fcf_chkrc}",
+    "NOTE: {END: fcf_chkrc}",
+    "NOTE: >>> after clean step, bat_abort=N",
+    "NOTE: >>> after failing step, bat_abort=Y"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

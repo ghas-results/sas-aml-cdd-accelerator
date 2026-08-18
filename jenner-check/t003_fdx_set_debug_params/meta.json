@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_fdx_set_debug_params",
+  "source_file": "macros/fdx_set_debug_params.sas",
+  "source_blob_sha": "ac2fe69d3771f7499e003cb32b9915849dd4ae8c",
+  "source_commit": "89b52be9d6090f3114b0b0f6db731a1ae54708e0",
+  "notes": "Batch framework's debug-level toggle (drives -d DEBUG_MACRO / -d DEBUG_ALL in bin/jobexec.sh). Caller drives all three branches (DEBUG_MACRO, DEBUG_ALL, default DEBUG_PERF) and runs a small DATA step after each so the resulting OPTIONS change is visible in the log; unmodified macro copied below the caller."
+}
