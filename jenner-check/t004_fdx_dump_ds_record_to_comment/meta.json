@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_fdx_dump_ds_record_to_comment",
+  "source_file": "macros/fdx_dump_ds_record_to_comment.sas",
+  "source_blob_sha": "0720716989b49da5a05c8df8c9581cdc6050509f",
+  "source_commit": "89b52be9d6090f3114b0b0f6db731a1ae54708e0",
+  "notes": "Transposes a one-record dataset into a single HTML comment string (normally handed to %fdx_add_comment.sas to post on a Visual Investigator case). Fed one fabricated case-summary record (invented case id/disposition/investigator/score, not real case data); unmodified macro copied below the caller."
+}

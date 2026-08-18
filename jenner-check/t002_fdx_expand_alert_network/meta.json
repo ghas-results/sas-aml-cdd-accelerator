@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_fdx_expand_alert_network",
+  "source_file": "macros/fdx_expand_alert_network.sas",
+  "source_blob_sha": "26eee6a640a642bc0b76081553b40b8fcdec4c4c",
+  "source_commit": "89b52be9d6090f3114b0b0f6db731a1ae54708e0",
+  "notes": "Self-contained AML alert-network consolidation macro (self-joins alert/transaction-key pairs until the network stops growing). Fed a small synthetic pab_alerts table (fabricated alert ids and transaction keys, two clusters) via inline datalines; unmodified macro copied below the caller."
+}

@@ -1,0 +1,5 @@
+                             HTML comment string produced by fdx_dump_ds_record_to_comment
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                comment_txt
+<h1>Data for Case CASE-00042</h1><table><tr><th>Field</th><th>Value</th></tr><tr><td><span style="color:#0378cd">alert_count</td><td>3</td></tr><tr><td><span style="color:#0378cd">case_id</td><td>CASE-00042</td></tr><tr><td><span style="color:#0378cd">disposition</td><td>ESCALATED</td></tr><tr><td><span style="color:#0378cd">investigator</td><td>J. Rivera</td></tr><tr><td><span style="color:#0378cd">risk_score</td><td>742</td></tr></table>
+

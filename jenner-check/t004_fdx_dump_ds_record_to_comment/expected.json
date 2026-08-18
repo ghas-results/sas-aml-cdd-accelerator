@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-18T19:30:00Z",
+  "_captured_run_id": "r_ec3a7d111a39411b9383360ec6bff660",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.hist_case_data (1 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 1 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "<h1>Data for Case CASE-00042</h1>",
+    "ESCALATED",
+    "J. Rivera"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

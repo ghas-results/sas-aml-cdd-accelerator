@@ -1,0 +1,27 @@
+{
+  "_captured_at": "2026-08-18T19:45:00Z",
+  "_captured_run_id": "r_e52bebb26fae4f4795a8cf94f2af8213",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "SYMBOLGEN:  Macro variable DEBUG_PARM resolves to DEBUG_MACRO",
+    "NOTE: Option SASTRACE changed to ,,,SA.",
+    "NOTE: Option MSGLEVEL changed to I.",
+    "NOTE: >>> after DEBUG_MACRO, debug_parm=DEBUG_MACRO",
+    "NOTE: >>> after DEBUG_ALL, debug_parm=DEBUG_ALL",
+    "NOTE: >>> after default branch, debug_parm=ANYTHING_ELSE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "debug_macro_branch",
+    "debug_all_branch",
+    "default_perf_branch"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
